@@ -19,7 +19,7 @@ model_link: 'https://huggingface.co/KhawajaAfnan/voicecode-asr'
 quantization: 'GGUF Q8_0 (1.8 GB) and Q4_K_M (1.1 GB), plus mmproj f16 audio encoder (0.6 GB)'
 runtime: transformers
 hardware_tested: 'NVIDIA RTX 4060 Ti 16 GB, Windows 11'
-demo_video: 'https://huggingface.co/KhawajaAfnan/voicecode-asr/blob/main/voicecode_demo.mp4'
+demo_video: 'https://www.linkedin.com/posts/khawaja-afnan-asif-30a7302a4_qwenlocalhackathon-qwen-speechrecognition-ugcPost-7532486996980748288-xjSM/'
 repo_link: 'https://huggingface.co/KhawajaAfnan/voicecode-asr'
 before_after:
   prompt: 'Audio: "migrations slash 20260506 underscore add underscore claim underscore index dot sql" (VoiceCodeBench clip technical_it_dev_028, held out)'
