@@ -6,8 +6,6 @@ members:
   github: 'KhawajaAfnan'
 - name: 'Mustafa Ahsan'
   github: 'mustafaahsan10'
-- name: 'Abdul Samad'
-  github: 'abdulsamad4576'
 one_liner: 'Local Qwen3-ASR-1.7B LoRA that writes exact URLs, paths, commands and IDs; beats 21 of 23 cloud ASR systems.'
 base_model: 'Qwen/Qwen3-ASR-1.7B'
 training_tool: other
