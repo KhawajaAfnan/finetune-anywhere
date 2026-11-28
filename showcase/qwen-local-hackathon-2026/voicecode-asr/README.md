@@ -204,6 +204,8 @@ we recommend Q8_0 until Q4_K_M is measured.
 ## Team
 
 - Khawaja Afnan Asif ([@KhawajaAfnan](https://github.com/KhawajaAfnan))
+- Mustafa Ahsan ([@mustafaahsan10](https://github.com/mustafaahsan10))
+- Abdul Samad ([@abdulsamad4576](https://github.com/abdulsamad4576))
 
 Credits: Qwen team (Qwen3-ASR-1.7B, Qwen3-TTS, Qwen3-4B-Instruct-2507, Qwen3-8B-Base), Kokoro TTS, LibriSpeech
 (CC BY 4.0), sakshee05 alphanumeric-audio-dataset (MIT), VoiceCodeBench by besimple-ai, llama.cpp, Remotion (demo
